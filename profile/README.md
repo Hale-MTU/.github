@@ -32,12 +32,12 @@
   <tr>
     <td width="120" align="center"><img src="openvitals-logo.png" alt="OpenVitals" width="96"></td>
     <td><strong><a href="https://github.com/Hale-MTU/OpenVitals">OpenVitals</a></strong> is the dashboard: it reads your Health Connect records and turns them into a daily view with a detail screen for each metric, imports the files you already have, records activities and workouts, logs the numbers only you know, computes insights on the phone, and builds a report your doctor can hold. The app declares no internet permission.<br>
-    <a href="https://play.google.com/store/apps/details?id=tech.mmarca.openvitals">Google Play</a> · <a href="https://f-droid.org/en/packages/tech.mmarca.openvitals/">F-Droid</a> · <a href="https://github.com/Hale-MTU/OpenVitals/releases">GitHub releases</a> · <a href="https://hale.ngo/docs/openvitals/">Docs</a></td>
+    <a href="https://play.google.com/store/apps/details?id=tech.mmarca.openvitals">Google Play</a> · <a href="https://f-droid.org/en/packages/tech.mmarca.openvitals/">F-Droid</a> · <a href="https://hale.ngo/fdroid/">Hale's F-Droid repository</a> · <a href="https://github.com/Hale-MTU/OpenVitals/releases">GitHub releases</a> · <a href="https://hale.ngo/docs/openvitals/">Docs</a></td>
   </tr>
   <tr>
     <td width="120" align="center"><img src="openwatch-mark.png" alt="OpenWatch" width="96"></td>
     <td><strong><a href="https://github.com/Hale-MTU/OpenWatch">OpenWatch</a></strong> is the devices: a phone app and a Wear OS watch app that pair Garmin, Huawei and Wear OS watches, a Xiaomi scale, Omron blood pressure monitors and standard Bluetooth health devices, copy what they record into Health Connect, and manage them. No internet permission either; everything travels between the device and the phone.<br>
-    <a href="https://play.google.com/store/apps/details?id=tech.mmarca.openwatch">Google Play</a> · <a href="https://f-droid.org/en/packages/tech.mmarca.openwatch/">F-Droid</a> · <a href="https://github.com/Hale-MTU/OpenWatch/releases">GitHub releases</a> · <a href="https://hale.ngo/docs/openwatch/">Docs</a></td>
+    <a href="https://play.google.com/store/apps/details?id=tech.mmarca.openwatch">Google Play</a> · <a href="https://f-droid.org/en/packages/tech.mmarca.openwatch/">F-Droid</a> · <a href="https://hale.ngo/fdroid/">Hale's F-Droid repository</a> · <a href="https://github.com/Hale-MTU/OpenWatch/releases">GitHub releases</a> · <a href="https://hale.ngo/docs/openwatch/">Docs</a></td>
   </tr>
   <tr>
     <td width="120" align="center"><img src="bridge-mark.png" alt="OpenBridge" width="96"></td>
